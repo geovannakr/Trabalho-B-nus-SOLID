@@ -1,3 +1,3 @@
 public interface PaymentMethod {
-    void pay(double amount);
+    void pay(double quantidade);
 }
