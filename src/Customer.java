@@ -11,7 +11,7 @@ public class Customer {
         return email;
     }
 
-    public boolean isStudent() {
+    public  boolean isStudent() {
         return isStudent;
     }
 }

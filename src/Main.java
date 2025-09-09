@@ -6,12 +6,17 @@ public class Main {
 
         Order order = criarPedidoDeExemplo();
 
-        CheckoutService checkout = new CheckoutService(
+        // add bonus
+        Container container = new Container();
+        CheckoutService checkout = container.createCheckoutService();
+
+
+        /*CheckoutService checkout = new CheckoutService(
             new PricingService(),
             new PixPayment(), 
             new BaseOrderRepository(),
             new EmailNotifier()
-        );
+        );*/
 
         double total = checkout.checkout(order);
         System.out.println("Total pago: R$" + total);
