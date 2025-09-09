@@ -1,3 +1,3 @@
-public interface Notifier {
+ interface Notifier {
     void notificar(String remetente, String mensagem);
 }

@@ -4,13 +4,12 @@ import java.util.ArrayList;
 public class Main {
     public static void main(String[] args) {
 
-        Order order = criarPedidoDeExemplo();
-
+       
         // add bonus
         Container container = new Container();
         CheckoutService checkout = container.createCheckoutService();
 
-
+        Order order = criarPedidoDeExemplo();
         /*CheckoutService checkout = new CheckoutService(
             new PricingService(),
             new PixPayment(), 

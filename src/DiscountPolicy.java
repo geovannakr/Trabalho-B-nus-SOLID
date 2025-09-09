@@ -1,4 +1,4 @@
-public interface DiscountPolicy {
+ interface DiscountPolicy {
  double applyDiscount(double total, Customer customer);
     
 } 
