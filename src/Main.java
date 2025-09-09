@@ -18,13 +18,13 @@ public class Main {
     }
 
     private static Order criarPedidoDeExemplo() {
-        Customer customer = new Customer("cliente@exemplo.com", true);
+        Customer customer = new Customer("teste2025@exemplo.com", true);
 
         List<OrderItem> items = new ArrayList<>();
         items.add(new OrderItem("Livro Java", 120.0, 1));
         items.add(new OrderItem("Caneta", 5.0, 3));
 
-        return new Order("ORDER123", items, customer);
+        return new Order("343445PG", items, customer);
     }
 }
 
